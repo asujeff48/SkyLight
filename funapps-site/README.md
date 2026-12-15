@@ -1,7 +1,7 @@
 # FunApps.net hub
 
 Static landing site for **funapps.net**: a home page plus a short page for each
-free-for-fun app (Sky Above, Quakers, Bigfoot) with a Launch button.
+free-for-fun app (Sky Above, Quakers, Bigfoot, Just a Phase) with a Launch button.
 
 You do **not** need to move the apps off Railway. Keep each app running where it
 already is, then point pretty domains at those same services.
@@ -15,12 +15,14 @@ already is, then point pretty domains at those same services.
 | `https://skyabove.funapps.net` | SkyLight / Sky Above Railway service |
 | `https://quakers.funapps.net` | Quakers Railway service |
 | `https://bigfoot.funapps.net` | BigFoot Railway service |
+| `https://justaphase.funapps.net` | Just a Phase Railway service |
 
 Current Railway URLs (used by Launch buttons until custom domains are live):
 
 - Sky Above: https://skylight-production-4337.up.railway.app
 - Quakers: https://quakers-production.up.railway.app
 - Bigfoot: https://bigfoot-production-6a2c.up.railway.app
+- Just a Phase: https://justaphase-production.up.railway.app
 
 ## 1. Deploy this hub on Railway
 
@@ -53,6 +55,7 @@ For each existing app service in Railway → **Custom Domain**:
 | SkyLight / Sky Above | `skyabove.funapps.net` |
 | Quakers | `quakers.funapps.net` |
 | BigFoot | `bigfoot.funapps.net` |
+| Just a Phase | `justaphase.funapps.net` |
 
 At the registrar, add a **CNAME** for each subdomain to the target Railway
 shows (often something like `xxx.up.railway.app`).
@@ -69,6 +72,7 @@ window.FUNAPPS_LAUNCH = {
   skyabove: 'https://skyabove.funapps.net',
   quakers: 'https://quakers.funapps.net',
   bigfoot: 'https://bigfoot.funapps.net',
+  justaphase: 'https://justaphase.funapps.net',
 }
 ```
 
@@ -91,3 +95,4 @@ Open http://localhost:4173
 - `/skyabove/` — Sky Above landing (free / just for fun + Launch)
 - `/quakers/` — Quakers landing
 - `/bigfoot/` — Bigfoot landing
+- `/justaphase/` — Just a Phase landing
